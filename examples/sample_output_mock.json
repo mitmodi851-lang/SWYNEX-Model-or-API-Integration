@@ -1,0 +1,52 @@
+[
+  {
+    "input": "The app crashes every time I try to upload a photo. I've lost two hours of work today.",
+    "analysis": {
+      "sentiment": "negative",
+      "category": "bug",
+      "urgency": "high",
+      "summary": "The app crashes every time I try to upload a photo. I've lost two hours of work ",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly."
+    }
+  },
+  {
+    "input": "I was charged twice for my monthly subscription and need a refund please.",
+    "analysis": {
+      "sentiment": "negative",
+      "category": "billing",
+      "urgency": "medium",
+      "summary": "I was charged twice for my monthly subscription and need a refund please.",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly."
+    }
+  },
+  {
+    "input": "Would be great if you could add a dark mode to the dashboard.",
+    "analysis": {
+      "sentiment": "neutral",
+      "category": "feature_request",
+      "urgency": "low",
+      "summary": "Would be great if you could add a dark mode to the dashboard.",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly."
+    }
+  },
+  {
+    "input": "Love the new update, the search is so much faster now. Thank you!",
+    "analysis": {
+      "sentiment": "positive",
+      "category": "praise",
+      "urgency": "low",
+      "summary": "Love the new update, the search is so much faster now. Thank you!",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly."
+    }
+  },
+  {
+    "input": "How do I change the email address linked to my account?",
+    "analysis": {
+      "sentiment": "neutral",
+      "category": "other",
+      "urgency": "low",
+      "summary": "How do I change the email address linked to my account?",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly."
+    }
+  }
+]
